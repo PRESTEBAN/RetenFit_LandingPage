@@ -1,1 +1,28 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --bg-primary: #0b141c;
+  --bg-surface: #18222c;
+  --bg-surface-hover: #212e3b;
+  --bg-subtle: #111b24;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #ffffff;
+  --text-secondary: #d4dce3;
+  --text-muted: #9aa7b4;
+
+  --accent-primary: #149cf0;
+  --accent-hover: #0d89d6;
+  --accent-glow: rgba(20, 156, 240, 0.35);
+
+  --accent-amber: #f59e0b;
+  --accent-pulse: #22d3ee;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  margin: 0.5;
+  min-height: 100vh;
+}
