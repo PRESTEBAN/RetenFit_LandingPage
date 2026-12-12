@@ -1,0 +1,35 @@
+<footer>
+  <div class="container">
+  <img src="/icono-pequeño.jpeg" alt="Icono RetenFit" class="icono-marca"/>
+    <div class="footer-section">
+      <h4>Acerca de nosotros</h4>
+      <p>Somos un emprendimiento en busca de ayudar a gimnasios con infraestructura para mantener sus socios.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Enlaces útiles</h4>
+      <ul>
+        <li><a href="/about">Acerca de</a></li>
+        <li><a href="/services">Servicios</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contáctanos</h4>
+      <p>Email: {{contact.email}} </p>
+      <p>WhatsApp:
+        <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">
+            +{{ contact.whatsappNumber }}
+        </a>
+      </p>
+      <div class="social-links">
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 RetenFit. Todos los derechos reservados.</p>
+  </div>
+</footer>

@@ -4,6 +4,7 @@
   --bg-surface: #18222c;
   --bg-surface-hover: #212e3b;
   --bg-subtle: #111b24;
+  --bg-footer: #11111b;
 
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.16);
@@ -13,7 +14,7 @@
   --text-muted: #9aa7b4;
 
   --accent-primary: #149cf0;
-  --accent-hover: #0d89d6;
+  --accent-hover: #38bdf8;
   --accent-glow: rgba(20, 156, 240, 0.35);
 
   --accent-amber: #f59e0b;
