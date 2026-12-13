@@ -7,4 +7,5 @@ import { Component } from '@angular/core';
   templateUrl: './biometric-hardware.component.html',
   styleUrl: './biometric-hardware.component.scss'
 })
-export class NavbarComponent {}
+
+export class BiometricHardwareComponent {}
