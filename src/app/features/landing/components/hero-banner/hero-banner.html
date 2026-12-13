@@ -1,1 +1,46 @@
-<p>hero-banner works!</p>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__bg" [style.--hero-image]="backgroundImage" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <span class="hero__badge">{{ hero.badge }}</span>
+
+    <h1 id="hero-title" class="hero__title">
+      {{ hero.title }}
+      <span class="hero__title-highlight">{{ hero.titleHighlight }}</span>
+    </h1>
+
+    <p class="hero__subtitle">{{ hero.subtitle }}</p>
+
+    <ul class="hero__metrics">
+      @for (metric of hero.metrics; track metric.label) {
+        <li class="hero__metric">
+          <strong class="hero__metric-value">{{ metric.value }}</strong>
+          <span class="hero__metric-label">{{ metric.label }}</span>
+        </li>
+      }
+    </ul>
+  </div>
+
+  <article class="hero-card" aria-label="Presentación de RetenFit">
+    <div class="hero-card__identity">
+      <img class="hero-card__logo" [src]="hero.card.logo" [alt]="hero.card.logoAlt" />
+      <p class="hero-card__tagline">{{ hero.card.tagline }}</p>
+    </div>
+
+    <p class="hero-card__description">{{ hero.card.description }}</p>
+
+    <div class="hero-card__actions">
+      <a class="btn btn--primary" [routerLink]="hero.card.primaryCta.href">
+        {{ hero.card.primaryCta.label }}
+      </a>
+      <a
+        class="btn btn--secondary"
+        [href]="hero.card.secondaryCta.href"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ hero.card.secondaryCta.label }}
+      </a>
+    </div>
+  </article>
+</section>
