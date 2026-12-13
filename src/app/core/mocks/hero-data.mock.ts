@@ -7,7 +7,6 @@ export interface HeroMetric {
 
 export interface HeroCta {
   label: string;
-  /** Ruta interna (routerLink) o URL externa según `external`. */
   href: string;
   external: boolean;
 }
@@ -38,7 +37,6 @@ export class HeroDataMock {
     titleHighlight: 'algoritmos que anticipan su abandono',
     subtitle:
       'RetenFit analiza la asistencia y el comportamiento de tus socios para detectar riesgos de deserción a tiempo y activar acciones que los mantienen entrenando.',
-    // Colocar la imagen en public/hero-gym.jpg. Si no existe, se muestra solo el degradado.
     backgroundImage: '/hero-gym.jpg',
     metrics: [
       { value: '+35%', label: 'retención trimestral' },
