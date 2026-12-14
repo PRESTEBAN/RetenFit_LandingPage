@@ -19,6 +19,8 @@
 
   --accent-amber: #f59e0b;
   --accent-pulse: #22d3ee;
+
+  --section-padding-y: clamp(2rem, 5vw, 3.5rem);
 }
 
 body {
