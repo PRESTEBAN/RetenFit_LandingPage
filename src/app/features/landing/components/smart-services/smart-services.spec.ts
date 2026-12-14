@@ -66,4 +66,19 @@ describe('SmartServices', () => {
 
     expect(dialog()).toBeNull();
   });
+
+  it('should show an empty state when there are no services', async () => {
+    const original = ServicesMock.services;
+    ServicesMock.services = [];
+    try {
+      const emptyFixture = TestBed.createComponent(SmartServices);
+      await emptyFixture.whenStable();
+      const emptyElement: HTMLElement = emptyFixture.nativeElement;
+
+      expect(emptyElement.querySelectorAll('.service-card').length).toBe(0);
+      expect(emptyElement.querySelector('.smart-services__empty')).not.toBeNull();
+    } finally {
+      ServicesMock.services = original;
+    }
+  });
 });

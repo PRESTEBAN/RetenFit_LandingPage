@@ -25,7 +25,7 @@ export class ServicesMock {
       id: 'alertas-inasistencia',
       titulo: 'Alertas de Inasistencia Automáticas',
       icono: '🔔',
-      resumenCorto: 'Avisa cuando un socio deja de asistir y activa el primer contacto.',
+      resumenCorto: 'Avisa cuando un socio deja de asistir a su rutina habitual y activa el primer contacto antes de que pase demasiado tiempo.',
       descripcionDetallada:
         'El sistema registra cada acceso desde el biométrico y compara la asistencia real con el hábito de cada persona. Cuando un socio supera los días sin venir que son normales para él, genera una alerta y puede enviar un mensaje de seguimiento. Resuelve la falta de seguimiento: nadie tiene que revisar listas a mano para notar quién desapareció.',
       beneficioClave: 'Ningún socio se pierde en silencio.',
@@ -56,7 +56,7 @@ export class ServicesMock {
     },
     {
       id: 'reactivacion-whatsapp',
-      titulo: 'Reactivación de Socios por WhatsApp',
+      titulo: 'Reactivación Automática de Socios Inactivos por WhatsApp',
       icono: '💬',
       resumenCorto: 'Recupera a quienes ya se alejaron con mensajes personalizados.',
       descripcionDetallada:

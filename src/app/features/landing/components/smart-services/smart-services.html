@@ -7,23 +7,29 @@
     </p>
   </header>
 
-  <div class="smart-services__grid">
-    @for (service of services; track service.id) {
-      <button
-        type="button"
-        class="service-card"
-        aria-haspopup="dialog"
-        (click)="open(service.id, $event)"
-      >
-        <span class="service-card__icon" aria-hidden="true">{{ service.icono }}</span>
-        <span class="service-card__title">{{ service.titulo }}</span>
-        <span class="service-card__summary">{{ service.resumenCorto }}</span>
-        <span class="service-card__link">
-          Ver cómo funciona <span aria-hidden="true">→</span>
-        </span>
-      </button>
-    }
-  </div>
+  @if (services.length > 0) {
+    <div class="smart-services__grid">
+      @for (service of services; track service.id) {
+        <button
+          type="button"
+          class="service-card"
+          aria-haspopup="dialog"
+          (click)="open(service.id, $event)"
+        >
+          <span class="service-card__icon" aria-hidden="true">{{ service.icono }}</span>
+          <span class="service-card__title">{{ service.titulo }}</span>
+          <span class="service-card__summary">{{ service.resumenCorto }}</span>
+          <span class="service-card__link">
+            Ver cómo funciona <span aria-hidden="true">→</span>
+          </span>
+        </button>
+      }
+    </div>
+  } @else {
+    <p class="smart-services__empty" role="status">
+      Estamos preparando nuevos servicios algorítmicos. Vuelve pronto.
+    </p>
+  }
 </section>
 
 @if (selected(); as service) {
