@@ -1,1 +1,73 @@
-<p>smart-services works!</p>
+<section class="smart-services" aria-labelledby="smart-services-title">
+  <header class="smart-services__header">
+    <h2 id="smart-services-title" class="smart-services__title">Servicios algorítmicos</h2>
+    <p class="smart-services__intro">
+      Cada algoritmo de RetenFit trabaja con los datos de asistencia de tu gimnasio. Toca una
+      tarjeta para ver cómo funciona.
+    </p>
+  </header>
+
+  @if (services.length > 0) {
+    <div class="smart-services__grid">
+      @for (service of services; track service.id) {
+        <button
+          type="button"
+          class="service-card"
+          aria-haspopup="dialog"
+          (click)="open(service.id, $event)"
+        >
+          <span class="service-card__icon" aria-hidden="true">{{ service.icono }}</span>
+          <span class="service-card__title">{{ service.titulo }}</span>
+          <span class="service-card__summary">{{ service.resumenCorto }}</span>
+          <span class="service-card__link">
+            Ver cómo funciona <span aria-hidden="true">→</span>
+          </span>
+        </button>
+      }
+    </div>
+  } @else {
+    <p class="smart-services__empty" role="status">
+      Estamos preparando nuevos servicios algorítmicos. Vuelve pronto.
+    </p>
+  }
+</section>
+
+@if (selected(); as service) {
+  <div class="modal-backdrop" (click)="close()">
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="service-modal-title"
+      (click)="$event.stopPropagation()"
+      (keydown.tab)="$event.preventDefault()"
+    >
+      <button
+        #closeButton
+        type="button"
+        class="modal__close"
+        aria-label="Cerrar detalle"
+        (click)="close()"
+      >
+        ✕
+      </button>
+
+      <div class="modal__header">
+        <span class="modal__icon" aria-hidden="true">{{ service.icono }}</span>
+        <h3 id="service-modal-title" class="modal__title">{{ service.titulo }}</h3>
+      </div>
+
+      <p class="modal__description">{{ service.descripcionDetallada }}</p>
+
+      <div class="modal__block modal__block--benefit">
+        <span class="modal__label">Beneficio clave</span>
+        <p>{{ service.beneficioClave }}</p>
+      </div>
+
+      <div class="modal__block">
+        <span class="modal__label">Ejemplo de uso</span>
+        <p>{{ service.ejemploUso }}</p>
+      </div>
+    </div>
+  </div>
+}

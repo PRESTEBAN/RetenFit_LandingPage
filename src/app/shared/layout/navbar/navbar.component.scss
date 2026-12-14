@@ -73,3 +73,35 @@ a:focus-visible {
   cursor: pointer;
   transition: background-color 0.2 ease, transform 0.15 ease;
 }
+
+@media (max-width: 700px) {
+  .container {
+    flex-wrap: wrap;
+    gap: 0.5rem 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .contenedor-logo-nombre .logo-marca {
+    height: 40px;
+    max-width: 140px;
+  }
+
+  .enlaces-navegacion {
+    order: 3;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 1.25rem;
+    margin: 0;
+    font-size: 0.75rem;
+
+    a {
+      display: inline-block;
+      padding: 0.6rem 0;
+    }
+  }
+
+  .boton-demo {
+    min-height: 44px;
+  }
+}
