@@ -33,15 +33,15 @@ const contact = ContactInfoMock.contactInfo;
 export class HeroDataMock {
   static heroData: HeroData = {
     badge: 'NUEVO · Retención inteligente para gimnasios',
-    title: 'Retén a tus clientes con',
+    title: 'Retén a tus socios con',
     titleHighlight: 'algoritmos que anticipan su abandono',
     subtitle:
-      'RetenFit analiza la asistencia y el comportamiento de tus socios para detectar riesgos de deserción a tiempo y activar acciones que los mantienen entrenando.',
+      'RetenFit convierte los registros de asistencia de tu gimnasio en alertas tempranas, para que actúes antes de perder a alguien.',
     backgroundImage: '/hero-gym.jpg',
     metrics: [
-      { value: '+35%', label: 'retención trimestral' },
-      { value: '-28%', label: 'bajas en el primer mes' },
-      { value: '24/7', label: 'monitoreo de asistencia' },
+      { value: '$300-$456', label: 'Pérdida anual estimada por cada socio que se va' },
+      { value: '1 mes', label: 'de prueba gratis' },
+      { value: 'Cada acceso', label: 'Registrado con huella digital' },
     ],
     card: {
       logo: '/titulo-grande.jpeg',
