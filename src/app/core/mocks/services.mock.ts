@@ -12,7 +12,7 @@ export class ServicesMock {
   static services: SmartService[] = [
     {
       id: 'predictor-abandono',
-      titulo: 'Predictor de Abandono por IA',
+      titulo: 'Predictor de Abandono con Machine Learning',
       icono: '🧠',
       resumenCorto: 'Detecta qué socios están por irse antes de que dejen de venir.',
       descripcionDetallada:
