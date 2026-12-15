@@ -12,7 +12,9 @@
     0 24px 48px rgba(0, 0, 0, 0.45);
   box-sizing: border-box;
 
-  * {
+  *,
+  *::before,
+  *::after {
     box-sizing: border-box;
   }
 
@@ -46,7 +48,7 @@
       border-radius: 8px;
     }
 
-    h1#titulo-login {
+    h1#titulo-registro {
       margin: 0;
       font-size: clamp(1.6rem, 4vw, 2.05rem);
       font-weight: 800;
@@ -57,13 +59,17 @@
     }
   }
 
-  // Formulario
-  .formulario-inicio-sesion {
+  // Formulario de registro
+  .formulario-registro {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
 
+    .seccion-gimnasio,
+    .seccion-encargado,
     .seccion-correo,
+    .seccion-whatsapp,
+    .seccion-socios,
     .seccion-contrasenia {
       display: flex;
       flex-direction: column;
@@ -78,10 +84,12 @@
       color: var(--accent-primary);
     }
 
-    input {
+    input,
+    select {
       width: 100%;
       padding: 0.9rem 1rem;
       font-size: 1rem;
+      font-family: inherit;
       color: var(--text-primary);
       background-color: var(--bg-subtle);
       border: 1px solid var(--border-strong);
@@ -107,10 +115,20 @@
         box-shadow: 0 0 0 3px var(--accent-glow);
       }
 
-      // Soporte opcional para estados de Angular Reactive Forms
-      &.ng-invalid.ng-touched {
+      // Validación visual en tiempo real con Angular Reactive Forms
+      &.ng-invalid.ng-touched,
+      &.ng-invalid.ng-dirty {
         border-color: var(--accent-amber);
         box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+      }
+    }
+
+    select {
+      cursor: pointer;
+
+      option {
+        background-color: var(--bg-surface);
+        color: var(--text-primary);
       }
     }
 
@@ -120,16 +138,10 @@
       line-height: 1.35;
       color: var(--accent-amber);
       margin-top: 0.15rem;
-
-      // Si quieres ocultarlo hasta que el input tenga error en Angular, descomenta:
-      // display: none;
-      // input.ng-invalid.ng-touched + & {
-      //   display: block;
-      // }
     }
 
     // Botón principal
-    .iniciar-sesion {
+    .registrar-gimnasio {
       margin-top: 0.5rem;
       width: 100%;
       padding: 1rem 1.25rem;
@@ -163,11 +175,72 @@
     }
   }
 
-  // Pie de formulario
+  // Estado de confirmación simulado
+  .confirmacion-registro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.85rem;
+    padding: 1.25rem;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+
+    .titulo-confirmacion {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--accent-primary);
+    }
+
+    .mensaje-confirmacion {
+      margin: 0;
+      font-size: 0.9rem;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .boton-secundario {
+      margin-top: 0.35rem;
+      width: 100%;
+      padding: 0.85rem 1.15rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      background-color: transparent;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      cursor: pointer;
+      transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+
+      &:hover {
+        background-color: var(--bg-surface-hover);
+        border-color: var(--accent-primary);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--accent-pulse);
+        outline-offset: 3px;
+      }
+    }
+  }
+
+  // Botón inferior para cambiar de vista (ej. volver al login)
   .pie-formulario {
     display: block;
+    width: 100%;
     margin-top: 1.5rem;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
     text-align: center;
+    font-family: inherit;
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.06em;
@@ -186,6 +259,12 @@
 
     &:hover .link-directo {
       color: var(--accent-hover);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--accent-pulse);
+      outline-offset: 4px;
+      border-radius: 6px;
     }
   }
 }
