@@ -1,15 +1,15 @@
 <nav class="baner-superior">
-    <div class="container">
-    <div class="contenedor-logo-nombre">
-        <img src ="/titulo-grande.jpeg" alt="Logo RetenFit" class="logo-marca"/>
+  <div class="container">
+    <div class="contenedor-logo-nombre" routerLink="/" style="cursor: pointer;">
+      <img src="/titulo-grande.jpeg" alt="Logo RetenFit" class="logo-marca" />
     </div>
 
     <ul class="enlaces-navegacion">
         <li>
-            <a routerLink="/servicios" routerLinkActive="activo">Servicios</a>
+            <a routerLink="/" fragment="servicios">Servicios</a>
         </li>
         <li>
-            <a routerLink="/hardware" routerLinkActive="activo">Hardware</a>
+            <a routerLink="/" fragment="hardware">Hardware</a>
         </li>
         <li>
             <a routerLink="/agendar-cita" routerLinkActive="activo">Agendar Cita</a>
@@ -17,7 +17,7 @@
     </ul>
 
     <button type="button" class="boton-demo" routerLink="/register">
-        Solicitar Demo
+      Solicitar Demo
     </button>
-    </div>
+  </div>
 </nav>
