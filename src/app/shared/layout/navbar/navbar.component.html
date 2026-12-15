@@ -5,15 +5,15 @@
     </div>
 
     <ul class="enlaces-navegacion">
-        <li>
-            <a routerLink="/" fragment="servicios">Servicios</a>
-        </li>
-        <li>
-            <a routerLink="/" fragment="hardware">Hardware</a>
-        </li>
-        <li>
-            <a routerLink="/agendar-cita" routerLinkActive="activo">Agendar Cita</a>
-        </li>
+      <li>
+        <a routerLink="/" fragment="servicios">Servicios</a>
+      </li>
+      <li>
+        <a routerLink="/" fragment="hardware">Hardware</a>
+      </li>
+      <li>
+        <a [href]="whatsappUrl" target="_blank" rel="noopener noreferrer">Agendar Cita</a>
+      </li>
     </ul>
 
     <button type="button" class="boton-demo" routerLink="/register">

@@ -17,10 +17,10 @@ export class ContactInfoMock {
         email: "contacto@gmail.com",
         address: "En línea",
         social: {
-            instagram : "@falta",
+            instagram: "https://www.instagram.com/retenfit/",
             linkedin: "@falta",
-            tiktok : "@falta",
-            facebook: "@falta",
+            tiktok: "https://www.tiktok.com/@retenfit5?is_from_webapp=1&sender_device=pc",
+            facebook: "https://www.facebook.com/profile.php?id=61597730784567",
         },
         gymWhatsappMessage:
         'Hola RetenFit, tenemos un gimnasio y nos gustaría recibir más información.',
